@@ -1,16 +1,16 @@
 
-001*LBL	"OBSRV"
+001*LBL "OBSRV"
 002 "V:0.3"
 003 FIX 2
 004*LBL e 
-005 "OBS *O+EaTc/" (OBS: Observe, Browse objects, Add objects, Browse equipment, add equipment, Template, clear Cur-file)
+005 "OBS *O+EaTc/"	(OBS: Observe, Browse objects, Add objects, Browse equipment, add equipment, Template, clear Cur-file)
 006 PMTK
 007 GTO IND X
 008*LBL 02
 009 "O-OBJ"
 010 0
 011 HSEKPTA
-012 "? S123VOGNX/" (Browse: Solar system, Star, 2xStar, 3xStar, Variable star, Open cluster, Globular, Nebulae, Galaxy, [up])
+012 "? S123VOGNX/"	(Browse: Solar system, Star, 2xStar, 3xStar, Variable star, Open cluster, Globular, Nebulae, Galaxy, [up])
 013 PMTK
 014 29
 015 +
@@ -20,7 +20,7 @@
 019 0
 020 HSEKPTA
 021 XEQ 98
-022 "+ S123VOGNX/" (Add: --''--)
+022 "+ S123VOGNX/"	(Add: --''--)
 023 PMTK
 024 39
 025 +
@@ -29,7 +29,7 @@
 028 "O-EQ"
 029 0
 030 HSEKPTA
-031 "? SEBF/" (Browse: Scope, Eyepiece, Barlow, Filter)
+031 "? SEBF/"	(Browse: Scope, Eyepiece, Barlow, Filter)
 032 PMTK
 033 49
 034 +
@@ -39,12 +39,12 @@
 038 0
 039 HSEKPTA
 040 XEQ 98
-041 "+ SEBF/" (Add: --''--)
+041 "+ SEBF/"	(Add: --''--)
 042 PMTK
 043 59
 044 +
 045 GTO IND X
-046*LBL 06  (use template)
+046*LBL 06	(use template)
 047 "PLUG MASS ST"
 048 PROMPT
 049 "TEMPLATE?"
@@ -54,7 +54,7 @@
 053 "TMPL. LOADED"
 054 PROMPT
 055 GTO e
-056*LBL 07  (clear O-CUR)
+056*LBL 07	(clear O-CUR)
 057 "O-CUR"
 058 0
 059 SKPTACR
@@ -62,7 +62,7 @@
 061*LBL 08 
 062 GTO 99
 063*LBL a 
-064*LBL 01  (start observing)
+064*LBL 01	(start observing)
 065*LBL "O-GO"
 066 "O-CUR"
 067 0
@@ -322,10 +322,10 @@
 321 HSEKPT
 322 HGETREC
 323 XQ2
-324 38 (ANUMDL)
+324 38	(ANUMDL)
 325 STO 03
 326 XQ2
-327 38 (ANUMDL)
+327 38	(ANUMDL)
 328 STO 04
 329 5
 330 STO 02
@@ -422,12 +422,12 @@
 421 HSEKPT
 422 HGETREC
 423 XQ2
-424 38 (ANUMDL)
+424 38	(ANUMDL)
 425 STO IND 02
 426 1
 427 ST+ 02
 428 XQ2
-429 38 (ANUMDL)
+429 38	(ANUMDL)
 430 STO IND 02
 431 1
 432 ST+ 02
